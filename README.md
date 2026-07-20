@@ -19,6 +19,8 @@ A full-stack web application built with Flask and YOLOv8 to analyze crowd behavi
 * **GPU:** PyTorch (CUDA 12.1)
 * **Frontend:** HTML5, CSS3, Jinja2
 
+Live Link: https://krishmistry18-crowdpulse.hf.space/login
+
 ## 🚀 How to Run
 1.  **Clone the repository:**
     ```bash
